@@ -63,6 +63,7 @@ const INDIVIDUAL_NAV = [
     items: [
       { href: '/individual/financial-health', icon: Heart,       label: 'Financial Health' },
       { href: '/individual/twin',             icon: GitMerge,    label: 'Financial Twin' },
+      { href: '/individual/ai-advisor',       icon: Bot,         label: 'AI Advisor' },
       { href: '/individual/avatar',           icon: Mic,         label: '3D Financial Avatar' },
       { href: '/individual/ai-lab',           icon: Boxes,       label: 'AI, MCP & 3D Lab' },
       { href: '/individual/security',         icon: ShieldCheck, label: 'Security & Sessions' },
@@ -653,8 +654,8 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
             }`}
           >
             <Link
-              href="/individual/avatar"
-              title="3D Financial Avatar"
+              href="/individual/ai-advisor"
+              title="AI Financial Advisor"
               className="w-9 h-9 rounded-full flex items-center justify-center text-white shadow-sm keep-white"
               style={{ backgroundColor: 'rgb(var(--color-primary))' }}
             >

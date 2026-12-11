@@ -188,7 +188,7 @@ export default function DashboardPage() {
                   <Link href="/individual/expenses" className="btn-dark-pill py-2.5 text-xs">
                     <Plus size={14} /> Log Expense
                   </Link>
-                  <Link href="/individual/avatar" className="btn-secondary py-2.5 text-xs">
+                  <Link href="/individual/ai-advisor" className="btn-secondary py-2.5 text-xs">
                     <Sparkles size={14} style={{ color: 'rgb(var(--color-primary))' }} /> Ask AI
                   </Link>
                 </div>

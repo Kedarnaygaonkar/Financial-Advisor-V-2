@@ -225,7 +225,7 @@ ROUTE_MAP: dict[str, str] = {
     "tax": "/individual/tax",
     "financial_health": "/individual/financial-health",
     "twin": "/individual/twin",
-    "ai_advisor": "/individual/avatar",
+    "ai_advisor": "/individual/ai-advisor",
     "avatar": "/individual/avatar",
     "ai_lab": "/individual/ai-lab",
     "security": "/individual/security",
